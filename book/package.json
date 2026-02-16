@@ -1,0 +1,22 @@
+{
+  "name": "技術書テンプレート",
+  "description": "Codex・Cline・DevContainerでAIと遊びながら本気で開発する実践ガイド",
+  "version": "0.0.0",
+  "author": "こぴぺたん <c_a_p_engineer>",
+  "scripts": {
+    "build": "vivliostyle build -o book.pdf",
+    "preview": "vivliostyle preview",
+    "press-ready": "vivliostyle build --press-ready --crop-marks -o print.pdf",
+    "build:sass": "npx --yes --package sass sass manuscripts/themes/theme-techbook-dojin/scss:manuscripts/themes/theme-techbook-dojin --no-source-map",
+    "watch:sass": "npx --yes --package sass sass manuscripts/themes/theme-techbook-dojin/scss:manuscripts/themes/theme-techbook-dojin --no-source-map --watch",
+    "lint:text": "npx --yes -p textlint -p textlint-rule-preset-ja-technical-writing -p textlint-rule-prh textlint -c .textlintrc.json 'manuscripts/**/*.md'",
+    "lint:text:fix": "npx --yes -p textlint -p textlint-rule-preset-ja-technical-writing -p textlint-rule-prh textlint --fix -c .textlintrc.json 'manuscripts/**/*.md'"
+  },
+  "dependencies": {
+    "@vivliostyle/cli": "^10.3.1",
+    "@vivliostyle/theme-techbook": "^2.0.1",
+    "pdf-lib": "^1.17.1"
+  },
+  "license": "クリエイティブ・コモンズ 表示 - 継承 4.0 国際 ライセンス",
+  "private": true
+}

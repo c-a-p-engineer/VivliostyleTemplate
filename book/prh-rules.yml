@@ -1,0 +1,28 @@
+# prh dictionary for project-specific terminology and formatting
+
+version: 1
+rules:
+  # ひらがな表記の統一
+  - expected: できる
+    patterns:
+      - 出来る
+
+  # 製品名の表記統一
+  - expected: ChatGPT
+    patterns:
+      - chatgpt
+      - Chat GPT
+      - ChatGTP
+
+  # 句点の連続禁止（「。。」→「。」）
+  - expected: 。
+    patterns:
+      - /。{2,}/
+
+  # 単位の前に半角スペース（例: 10 MB）
+  - expected: "$1 $2"
+    patterns:
+      - /(\d+)(?:\s|\u00A0)?(KB|MB|GB|TB|dpi|px)\b/
+    prhOptions:
+      wordBoundary: false
+

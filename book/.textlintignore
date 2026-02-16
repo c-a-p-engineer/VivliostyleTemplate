@@ -1,0 +1,7 @@
+# ignore generated and non-text contents
+node_modules/
+.vivliostyle/
+manuscripts/images/
+manuscripts/themes/
+output.pdf
+

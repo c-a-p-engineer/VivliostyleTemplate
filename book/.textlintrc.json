@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "preset-ja-technical-writing": true,
+    "no-mix-dearu-desumasu": {
+      "preferInBody": "ですます",
+      "strict": false,
+      "ignoreFootnotes": true
+    },
+    "max-ten": {
+      "max": 2
+    },
+    "sentence-length": {
+      "max": 80,
+      "skipUrl": true,
+      "skipCodeBlocks": true,
+      "skipQuotes": true
+    },
+    "ja-no-mixed-period": {
+      "periodMark": "。", 
+      "commaMark": "、"
+    },
+    "prh": {
+      "rulePaths": [
+        "./prh-rules.yml"
+      ]
+    }
+  }
+}
